@@ -1,6 +1,6 @@
 namespace EmployeeManagementAPI.Data;
 
-public class EmployeeData
+public static class EmployeeData
 {
-    
+   
 }
