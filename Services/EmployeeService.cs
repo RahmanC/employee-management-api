@@ -18,16 +18,16 @@ public class EmployeeService : IEmployeeService
         return employee;
     }
 
-    public Employee GetEmployeeByDepartment(string department)
+    public List<Employee> GetEmployeesByDepartment(string department)
     {
-        var employee = EmployeeData.Employees.FirstOrDefault(x => x.Department.ToLower() == department.ToLower());
-        return employee;
+        var employees = EmployeeData.Employees.FindAll(x => x.Department.ToLower() == department.ToLower());
+        return employees;
     }
 
-    public Employee GetEmployeeBySalaryRange(double amount)
+    public List<Employee> GetEmployeesBySalaryAboveAnAmount(double amount)
     {
-        var employee = EmployeeData.Employees.FirstOrDefault(x => x.Salary > amount);
-        return employee;
+        var employees = EmployeeData.Employees.FindAll(x => x.Salary > amount);
+        return employees;
     }
 
     public int GetEmployeeCount()

@@ -9,9 +9,9 @@ public interface IEmployeeService
 
     Employee GetEmployeeById(int id);
 
-    Employee GetEmployeeByDepartment(string department);
+    List<Employee> GetEmployeesByDepartment(string department);
     
-    Employee GetEmployeeBySalaryRange(double amount);
+    List<Employee> GetEmployeesBySalaryAboveAnAmount(double amount);
 
     int GetEmployeeCount();
     
