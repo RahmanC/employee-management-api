@@ -8,9 +8,11 @@ namespace EmployeeManagementAPI.Controllers;
 [Route("api/[controller]")]
 public class EmployeeController : ControllerBase
 {
-    // abstraction
+    // IEmployeeService abstracts the implementation — controller doesn't
+    // need to know HOW the service works, just what it can do
     private readonly IEmployeeService _employeeService;
 
+    // EmployeeService is injected by DI container at runtime
     public EmployeeController(IEmployeeService employeeService)
     {
         _employeeService = employeeService;

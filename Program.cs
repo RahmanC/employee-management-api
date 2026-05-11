@@ -10,6 +10,7 @@ builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
+// register EmployeeService for dependency injection, when IEmployeeService is requested, .NET injects EmployeeService
 builder.Services.AddScoped<IEmployeeService, EmployeeService>();
 
 var app = builder.Build();
