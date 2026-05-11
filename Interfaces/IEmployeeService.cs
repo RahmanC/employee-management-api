@@ -9,6 +9,12 @@ public interface IEmployeeService
 
     Employee GetEmployeeById(int id);
 
+    Employee GetEmployeeByDepartment(string department);
+    
+    Employee GetEmployeeBySalaryRange(double amount);
+
+    int GetEmployeeCount();
+    
     Employee CreateEmployee(CreateEmployeeDto request);
     
     Employee UpdateEmployee(int id, CreateEmployeeDto request);
